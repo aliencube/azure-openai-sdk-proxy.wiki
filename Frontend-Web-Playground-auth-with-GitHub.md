@@ -1,0 +1,1 @@
+- [[Frontend Web] Playground auth with GitHub · Issue #10 · aliencube/azure-openai-sdk-proxy](https://github.com/aliencube/azure-openai-sdk-proxy/issues/10)
