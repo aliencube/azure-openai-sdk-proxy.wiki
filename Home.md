@@ -26,5 +26,5 @@ git clone --mirror https://github.com/your-namespace/your-project.wiki.git
 # 해당 디렉토리로 이동한 다음
 cd your-project
 # 푸시해주면 됩니다
-git puth --mirror https://github.com/your-namespace/your-project.wiki.git
+git push --mirror https://github.com/your-namespace/your-project.wiki.git
 ```
