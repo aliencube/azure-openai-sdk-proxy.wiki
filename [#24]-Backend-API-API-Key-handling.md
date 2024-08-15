@@ -1,1 +1,0 @@
-- [[Backend API] API Key handling · Issue #24 · aliencube/azure-openai-sdk-proxy (github.com)](https://github.com/aliencube/azure-openai-sdk-proxy/issues/24)
