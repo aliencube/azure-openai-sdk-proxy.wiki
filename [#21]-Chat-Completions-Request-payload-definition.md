@@ -1,1 +1,0 @@
-- [[Chat Completions] Request payload definition · Issue #21 · aliencube/azure-openai-sdk-proxy (github.com)](https://github.com/aliencube/azure-openai-sdk-proxy/issues/21)
