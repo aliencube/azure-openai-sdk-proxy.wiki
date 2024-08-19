@@ -6,7 +6,7 @@
 5. 빨간 error, 주황 warn을 없앤후 제출하면 완료!
 
 
-## 만약 조금더 편하게 검사하고자 한다면
+## 만약 조금만더 편하게 하려면..
 ```shell
 # .NET 프로젝트를 백그라운드에서 실행
 dotnet run --project src/AzureOpenAIProxy.AppHost &
