@@ -26,4 +26,7 @@ kill $DOTNET_PID
 
 # Spectral로 린트 수행
 spectral lint swagger.json
+
+# 현재 파이프라인은 아래 커맨드로 실행되고 있습니다. 
+spectral lint -f json -F warn -D -q swagger.json | ConvertFrom-Json
 ```
