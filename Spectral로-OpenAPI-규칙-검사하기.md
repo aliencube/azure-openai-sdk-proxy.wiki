@@ -17,7 +17,7 @@ DOTNET_PID=$!
 # .NET 프로젝트가 완전히 기동될 때까지 대기 (필요에 따라 조정)
 sleep 10
 
-# Swagger 파일 다운로드
+# Swagger 파일 다운로드 (curl이 localhost 보안 연결에 실패할 경우 주소 앞에 -k를 붙여주세요)
 rm -f swagger.json
 curl https://localhost:7001/swagger/v1.0.0/swagger.json -O
 
